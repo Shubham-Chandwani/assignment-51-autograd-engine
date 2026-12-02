@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "micrograd_lite"
+version = "0.1.0"
+description = "Custom Autograd Engine for Assignment 51"
+dependencies = [
+    "numpy", "pandas", "numba", "h5py", "matplotlib", "seaborn", "patsy", "statsmodels", "scikit-learn"
+]
+
+[project.optional-dependencies]
+spark = ["pyspark"]
+bench = ["torch", "tensorflow", "keras"]
+
+[tool.setuptools.packages.find]
+include = ["micrograd*"]
